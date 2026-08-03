@@ -1,5 +1,75 @@
 [
   {
+    "id": "INT-ASYNCAPI-2026-01",
+    "ecosystem": "npm",
+    "package": "@asyncapi/generator",
+    "affected": "==3.3.1",
+    "severity": "critical",
+    "summary": "Compromised @asyncapi release with multi-stage Miasma infostealer/worm (IPFS payload); malicious version unpublished, reinstall a clean version",
+    "source": "thehackernews-2026-07 / compromised-asyncapi-npm-packages",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html",
+      "https://www.bleepingcomputer.com/news/security/-asyncapi-npm-packages-infected-with-credential-stealing-malware/"
+    ]
+  },
+  {
+    "id": "INT-ASYNCAPI-2026-02",
+    "ecosystem": "npm",
+    "package": "@asyncapi/generator-helpers",
+    "affected": "==1.1.1",
+    "severity": "critical",
+    "summary": "Compromised @asyncapi release with multi-stage Miasma infostealer/worm (IPFS payload); malicious version unpublished, reinstall a clean version",
+    "source": "thehackernews-2026-07 / compromised-asyncapi-npm-packages",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html",
+      "https://www.bleepingcomputer.com/news/security/-asyncapi-npm-packages-infected-with-credential-stealing-malware/"
+    ]
+  },
+  {
+    "id": "INT-ASYNCAPI-2026-03",
+    "ecosystem": "npm",
+    "package": "@asyncapi/generator-components",
+    "affected": "==0.7.1",
+    "severity": "critical",
+    "summary": "Compromised @asyncapi release with multi-stage Miasma infostealer/worm (IPFS payload); malicious version unpublished, reinstall a clean version",
+    "source": "thehackernews-2026-07 / compromised-asyncapi-npm-packages",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html",
+      "https://www.bleepingcomputer.com/news/security/-asyncapi-npm-packages-infected-with-credential-stealing-malware/"
+    ]
+  },
+  {
+    "id": "INT-ASYNCAPI-2026-04",
+    "ecosystem": "npm",
+    "package": "@asyncapi/specs",
+    "affected": "==6.11.2",
+    "severity": "critical",
+    "summary": "Compromised @asyncapi release with multi-stage Miasma infostealer/worm (IPFS payload); malicious version unpublished, reinstall a clean version",
+    "source": "thehackernews-2026-07 / compromised-asyncapi-npm-packages",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html",
+      "https://www.bleepingcomputer.com/news/security/-asyncapi-npm-packages-infected-with-credential-stealing-malware/"
+    ]
+  },
+  {
+    "id": "INT-ASYNCAPI-2026-05",
+    "ecosystem": "npm",
+    "package": "@asyncapi/specs",
+    "affected": "==6.11.2-alpha.1",
+    "severity": "critical",
+    "summary": "Compromised @asyncapi release with multi-stage Miasma infostealer/worm (IPFS payload); malicious version unpublished, reinstall a clean version",
+    "source": "thehackernews-2026-07 / compromised-asyncapi-npm-packages",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html",
+      "https://www.bleepingcomputer.com/news/security/-asyncapi-npm-packages-infected-with-credential-stealing-malware/"
+    ]
+  },
+  {
     "id": "INT-JSCRAMBLER-2026-01",
     "ecosystem": "npm",
     "package": "jscrambler",
