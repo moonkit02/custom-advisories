@@ -1,0 +1,240 @@
+[
+  {
+    "id": "INT-PAYSAFE-2026-01",
+    "ecosystem": "npm",
+    "package": "paysafe-checkout",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-02",
+    "ecosystem": "npm",
+    "package": "paysafe-vault",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-03",
+    "ecosystem": "npm",
+    "package": "neteller",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-04",
+    "ecosystem": "npm",
+    "package": "skrill-payments",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-05",
+    "ecosystem": "npm",
+    "package": "paysafe-js",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-06",
+    "ecosystem": "npm",
+    "package": "paysafe-api",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-07",
+    "ecosystem": "npm",
+    "package": "paysafe-node",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-08",
+    "ecosystem": "npm",
+    "package": "paysafe-cards",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-09",
+    "ecosystem": "npm",
+    "package": "paysafe-fraud",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-10",
+    "ecosystem": "npm",
+    "package": "paysafe-kyc",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-11",
+    "ecosystem": "npm",
+    "package": "skrill",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-12",
+    "ecosystem": "npm",
+    "package": "skrill-sdk",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-13",
+    "ecosystem": "npm",
+    "package": "paysafe-payments",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (npm) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-14",
+    "ecosystem": "pip",
+    "package": "paysafe-kyc",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (pip) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-15",
+    "ecosystem": "pip",
+    "package": "paysafe-payments",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (pip) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-16",
+    "ecosystem": "pip",
+    "package": "paysafe-sdk",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (pip) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  },
+  {
+    "id": "INT-PAYSAFE-2026-17",
+    "ecosystem": "pip",
+    "package": "paysafe-api",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious typosquat of a Paysafe/Skrill/Neteller payment SDK (pip) stealing credentials and env-var tokens; every published version is malicious",
+    "source": "socketdev-2026-07 / npm-pypi-campaign-typosquats-payment-apps",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
+      "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
+    ]
+  }
+]
