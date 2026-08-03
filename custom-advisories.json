@@ -320,5 +320,159 @@
       "https://socket.dev/blog/npm-pypi-campaign-typosquats-popular-secure-payment-apps",
       "https://thehackernews.com/2026/07/threatsday-cloud-bucket-hijacking.html"
     ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-01",
+    "ecosystem": "nuget",
+    "package": "albion-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-02",
+    "ecosystem": "nuget",
+    "package": "amazing-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-03",
+    "ecosystem": "nuget",
+    "package": "calc-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-04",
+    "ecosystem": "nuget",
+    "package": "grandrp-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-05",
+    "ecosystem": "nuget",
+    "package": "gta5rp-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-06",
+    "ecosystem": "nuget",
+    "package": "l2-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-07",
+    "ecosystem": "nuget",
+    "package": "majestic-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-08",
+    "ecosystem": "nuget",
+    "package": "rmrp-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-09",
+    "ecosystem": "nuget",
+    "package": "rusfish4-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-10",
+    "ecosystem": "nuget",
+    "package": "throne-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
+  },
+  {
+    "id": "INT-NUGET-GAMECHEAT-2026-11",
+    "ecosystem": "nuget",
+    "package": "trigger-x-x",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious NuGet game-cheat/utility package; two-stage downloader dropping pepesoft.exe payload (every version malicious)",
+    "source": "socketdev-2026-07 / 11-malicious-nuget-tools-pose-as-game-cheats",
+    "cwe": "CWE-506",
+    "references": [
+      "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
+      "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
+    ]
   }
 ]
