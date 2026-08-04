@@ -1,0 +1,11 @@
+name: validate-advisories
+on:
+  push:
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate custom-advisories.json
+        run: python3 validate.py custom-advisories.json
