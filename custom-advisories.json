@@ -1,51 +1,9 @@
 [
   {
-    "id": "INT-ASYNCAPI-2026-01",
-    "ecosystem": "npm",
-    "package": "@asyncapi/generator",
-    "affected": "==3.3.1",
-    "severity": "critical",
-    "summary": "Compromised @asyncapi release with multi-stage Miasma infostealer/worm (IPFS payload); malicious version unpublished, reinstall a clean version",
-    "source": "thehackernews-2026-07 / compromised-asyncapi-npm-packages",
-    "cwe": "CWE-506",
-    "references": [
-      "https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html",
-      "https://www.bleepingcomputer.com/news/security/-asyncapi-npm-packages-infected-with-credential-stealing-malware/"
-    ]
-  },
-  {
-    "id": "INT-ASYNCAPI-2026-02",
-    "ecosystem": "npm",
-    "package": "@asyncapi/generator-helpers",
-    "affected": "==1.1.1",
-    "severity": "critical",
-    "summary": "Compromised @asyncapi release with multi-stage Miasma infostealer/worm (IPFS payload); malicious version unpublished, reinstall a clean version",
-    "source": "thehackernews-2026-07 / compromised-asyncapi-npm-packages",
-    "cwe": "CWE-506",
-    "references": [
-      "https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html",
-      "https://www.bleepingcomputer.com/news/security/-asyncapi-npm-packages-infected-with-credential-stealing-malware/"
-    ]
-  },
-  {
     "id": "INT-ASYNCAPI-2026-03",
     "ecosystem": "npm",
     "package": "@asyncapi/generator-components",
     "affected": "==0.7.1",
-    "severity": "critical",
-    "summary": "Compromised @asyncapi release with multi-stage Miasma infostealer/worm (IPFS payload); malicious version unpublished, reinstall a clean version",
-    "source": "thehackernews-2026-07 / compromised-asyncapi-npm-packages",
-    "cwe": "CWE-506",
-    "references": [
-      "https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html",
-      "https://www.bleepingcomputer.com/news/security/-asyncapi-npm-packages-infected-with-credential-stealing-malware/"
-    ]
-  },
-  {
-    "id": "INT-ASYNCAPI-2026-04",
-    "ecosystem": "npm",
-    "package": "@asyncapi/specs",
-    "affected": "==6.11.2",
     "severity": "critical",
     "summary": "Compromised @asyncapi release with multi-stage Miasma infostealer/worm (IPFS payload); malicious version unpublished, reinstall a clean version",
     "source": "thehackernews-2026-07 / compromised-asyncapi-npm-packages",
@@ -67,76 +25,6 @@
     "references": [
       "https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html",
       "https://www.bleepingcomputer.com/news/security/-asyncapi-npm-packages-infected-with-credential-stealing-malware/"
-    ]
-  },
-  {
-    "id": "INT-JSCRAMBLER-2026-01",
-    "ecosystem": "npm",
-    "package": "jscrambler",
-    "affected": "==8.14.0",
-    "severity": "critical",
-    "summary": "Compromised jscrambler release with a preinstall hook that drops a Rust infostealer; upgrade to the clean 8.22 or later",
-    "source": "thehackernews-2026-07 / compromised-jscrambler-8140-npm-release",
-    "cwe": "CWE-506",
-    "fixed": "8.22",
-    "references": [
-      "https://thehackernews.com/2026/07/compromised-jscrambler-8140-npm-release.html"
-    ]
-  },
-  {
-    "id": "INT-JSCRAMBLER-2026-02",
-    "ecosystem": "npm",
-    "package": "jscrambler",
-    "affected": "==8.16.0",
-    "severity": "critical",
-    "summary": "Compromised jscrambler release with a preinstall hook that drops a Rust infostealer; upgrade to the clean 8.22 or later",
-    "source": "thehackernews-2026-07 / compromised-jscrambler-8140-npm-release",
-    "cwe": "CWE-506",
-    "fixed": "8.22",
-    "references": [
-      "https://thehackernews.com/2026/07/compromised-jscrambler-8140-npm-release.html"
-    ]
-  },
-  {
-    "id": "INT-JSCRAMBLER-2026-03",
-    "ecosystem": "npm",
-    "package": "jscrambler",
-    "affected": "==8.17.0",
-    "severity": "critical",
-    "summary": "Compromised jscrambler release with a preinstall hook that drops a Rust infostealer; upgrade to the clean 8.22 or later",
-    "source": "thehackernews-2026-07 / compromised-jscrambler-8140-npm-release",
-    "cwe": "CWE-506",
-    "fixed": "8.22",
-    "references": [
-      "https://thehackernews.com/2026/07/compromised-jscrambler-8140-npm-release.html"
-    ]
-  },
-  {
-    "id": "INT-JSCRAMBLER-2026-04",
-    "ecosystem": "npm",
-    "package": "jscrambler",
-    "affected": "==8.18.0",
-    "severity": "critical",
-    "summary": "Compromised jscrambler release with a preinstall hook that drops a Rust infostealer; upgrade to the clean 8.22 or later",
-    "source": "thehackernews-2026-07 / compromised-jscrambler-8140-npm-release",
-    "cwe": "CWE-506",
-    "fixed": "8.22",
-    "references": [
-      "https://thehackernews.com/2026/07/compromised-jscrambler-8140-npm-release.html"
-    ]
-  },
-  {
-    "id": "INT-JSCRAMBLER-2026-05",
-    "ecosystem": "npm",
-    "package": "jscrambler",
-    "affected": "==8.20.0",
-    "severity": "critical",
-    "summary": "Compromised jscrambler release with a preinstall hook that drops a Rust infostealer; upgrade to the clean 8.22 or later",
-    "source": "thehackernews-2026-07 / compromised-jscrambler-8140-npm-release",
-    "cwe": "CWE-506",
-    "fixed": "8.22",
-    "references": [
-      "https://thehackernews.com/2026/07/compromised-jscrambler-8140-npm-release.html"
     ]
   },
   {
