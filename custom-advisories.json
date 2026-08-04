@@ -362,5 +362,96 @@
       "https://socket.dev/blog/11-malicious-nuget-tools-pose-as-game-cheats",
       "https://thehackernews.com/2026/07/threatsday-game-cheat-spyware-24-hour.html"
     ]
+  },
+  {
+    "id": "INT-SLEEPERGEM-2026-01",
+    "ecosystem": "rubygems",
+    "package": "git_credential_manager",
+    "affected": "==2.8.0",
+    "severity": "critical",
+    "summary": "SleeperGem malicious RubyGems loader: fetches 2nd-stage payload from a Forgejo host, skips CI runners, targets developer machines with persistence + setuid-root escalation",
+    "source": "thehackernews-2026-07 / sleepergem-uses-three-malicious",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/sleepergem-uses-three-malicious.html"
+    ]
+  },
+  {
+    "id": "INT-SLEEPERGEM-2026-02",
+    "ecosystem": "rubygems",
+    "package": "git_credential_manager",
+    "affected": "==2.8.1",
+    "severity": "critical",
+    "summary": "SleeperGem malicious RubyGems loader: fetches 2nd-stage payload from a Forgejo host, skips CI runners, targets developer machines with persistence + setuid-root escalation",
+    "source": "thehackernews-2026-07 / sleepergem-uses-three-malicious",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/sleepergem-uses-three-malicious.html"
+    ]
+  },
+  {
+    "id": "INT-SLEEPERGEM-2026-03",
+    "ecosystem": "rubygems",
+    "package": "git_credential_manager",
+    "affected": "==2.8.2",
+    "severity": "critical",
+    "summary": "SleeperGem malicious RubyGems loader: fetches 2nd-stage payload from a Forgejo host, skips CI runners, targets developer machines with persistence + setuid-root escalation",
+    "source": "thehackernews-2026-07 / sleepergem-uses-three-malicious",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/sleepergem-uses-three-malicious.html"
+    ]
+  },
+  {
+    "id": "INT-SLEEPERGEM-2026-04",
+    "ecosystem": "rubygems",
+    "package": "git_credential_manager",
+    "affected": "==2.8.3",
+    "severity": "critical",
+    "summary": "SleeperGem malicious RubyGems loader: fetches 2nd-stage payload from a Forgejo host, skips CI runners, targets developer machines with persistence + setuid-root escalation",
+    "source": "thehackernews-2026-07 / sleepergem-uses-three-malicious",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/sleepergem-uses-three-malicious.html"
+    ]
+  },
+  {
+    "id": "INT-SLEEPERGEM-2026-05",
+    "ecosystem": "rubygems",
+    "package": "Dendreo",
+    "affected": "==1.1.3",
+    "severity": "critical",
+    "summary": "SleeperGem malicious RubyGems loader: fetches 2nd-stage payload from a Forgejo host, skips CI runners, targets developer machines with persistence + setuid-root escalation",
+    "source": "thehackernews-2026-07 / sleepergem-uses-three-malicious",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/sleepergem-uses-three-malicious.html"
+    ]
+  },
+  {
+    "id": "INT-SLEEPERGEM-2026-06",
+    "ecosystem": "rubygems",
+    "package": "Dendreo",
+    "affected": "==1.1.4",
+    "severity": "critical",
+    "summary": "SleeperGem malicious RubyGems loader: fetches 2nd-stage payload from a Forgejo host, skips CI runners, targets developer machines with persistence + setuid-root escalation",
+    "source": "thehackernews-2026-07 / sleepergem-uses-three-malicious",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/sleepergem-uses-three-malicious.html"
+    ]
+  },
+  {
+    "id": "INT-SLEEPERGEM-2026-07",
+    "ecosystem": "rubygems",
+    "package": "fastlane-plugin-run_tests_firebase_testlab",
+    "affected": "==0.3.2",
+    "severity": "critical",
+    "summary": "SleeperGem malicious RubyGems loader: fetches 2nd-stage payload from a Forgejo host, skips CI runners, targets developer machines with persistence + setuid-root escalation",
+    "source": "thehackernews-2026-07 / sleepergem-uses-three-malicious",
+    "cwe": "CWE-506",
+    "references": [
+      "https://thehackernews.com/2026/07/sleepergem-uses-three-malicious.html"
+    ]
   }
 ]
