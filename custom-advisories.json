@@ -9,6 +9,21 @@
     "source": "thehackernews-2026-07 / threatsday-android-spyware-plc-attacks",
     "cwe": "CWE-506",
     "references": [
+      "https://safedep.io/malicious-copilot-mcp-apex-npm-macos-infostealer/",
+      "https://thehackernews.com/2026/07/threatsday-android-spyware-plc-attacks.html"
+    ]
+  },
+  {
+    "id": "INT-APEX-2026-02",
+    "ecosystem": "npm",
+    "package": "@apexfdn/copilot-mcp",
+    "affected": "*",
+    "severity": "critical",
+    "summary": "Malicious npm package (operator-controlled MCP-server front) - postinstall dropper; macOS AppleScript payload phishes login password and steals keychain/wallets/SSH/AWS/Telegram, LaunchAgent C2 backdoor",
+    "source": "safedep-2026-07 / malicious-copilot-mcp-apex-npm-macos-infostealer",
+    "cwe": "CWE-506",
+    "references": [
+      "https://safedep.io/malicious-copilot-mcp-apex-npm-macos-infostealer/",
       "https://thehackernews.com/2026/07/threatsday-android-spyware-plc-attacks.html"
     ]
   },
