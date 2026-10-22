@@ -481,5 +481,69 @@
     "references": [
       "https://thehackernews.com/2026/07/sleepergem-uses-three-malicious.html"
     ]
+  },
+  {
+    "id": "INT-PHP2SHELL-2026-10-82",
+    "ecosystem": "composer",
+    "package": "php",
+    "affected": ">=8.2.0 <8.2.35",
+    "severity": "critical",
+    "summary": "PHP engine memory-safety RCE (\"php2shell\"): use-after-free from stale global state after fatal/OOM errors allows unauthenticated remote memory disclosure via the PHPSESSID cookie and remote code execution, independent of application code. CVE-2026-109619 (+ CVE-2026-109618).",
+    "source": "wiz-2026-10 / php2shell-php-rce",
+    "cwe": "CWE-416",
+    "fixed": "8.2.35",
+    "references": [
+      "https://www.wiz.io/blog/php2shell-php-rce",
+      "https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-109619"
+    ]
+  },
+  {
+    "id": "INT-PHP2SHELL-2026-10-83",
+    "ecosystem": "composer",
+    "package": "php",
+    "affected": ">=8.3.0 <8.3.36",
+    "severity": "critical",
+    "summary": "PHP engine memory-safety RCE (\"php2shell\"): use-after-free from stale global state after fatal/OOM errors allows unauthenticated remote memory disclosure via the PHPSESSID cookie and remote code execution, independent of application code. CVE-2026-109619 (+ CVE-2026-109618).",
+    "source": "wiz-2026-10 / php2shell-php-rce",
+    "cwe": "CWE-416",
+    "fixed": "8.3.36",
+    "references": [
+      "https://www.wiz.io/blog/php2shell-php-rce",
+      "https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-109619"
+    ]
+  },
+  {
+    "id": "INT-PHP2SHELL-2026-10-84",
+    "ecosystem": "composer",
+    "package": "php",
+    "affected": ">=8.4.0 <8.4.27",
+    "severity": "critical",
+    "summary": "PHP engine memory-safety RCE (\"php2shell\"): use-after-free from stale global state after fatal/OOM errors allows unauthenticated remote memory disclosure via the PHPSESSID cookie and remote code execution, independent of application code. CVE-2026-109619 (+ CVE-2026-109618).",
+    "source": "wiz-2026-10 / php2shell-php-rce",
+    "cwe": "CWE-416",
+    "fixed": "8.4.27",
+    "references": [
+      "https://www.wiz.io/blog/php2shell-php-rce",
+      "https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-109619"
+    ]
+  },
+  {
+    "id": "INT-PHP2SHELL-2026-10-85",
+    "ecosystem": "composer",
+    "package": "php",
+    "affected": ">=8.5.0 <8.5.12",
+    "severity": "critical",
+    "summary": "PHP engine memory-safety RCE (\"php2shell\"): use-after-free from stale global state after fatal/OOM errors allows unauthenticated remote memory disclosure via the PHPSESSID cookie and remote code execution, independent of application code. CVE-2026-109619 (+ CVE-2026-109618).",
+    "source": "wiz-2026-10 / php2shell-php-rce",
+    "cwe": "CWE-416",
+    "fixed": "8.5.12",
+    "references": [
+      "https://www.wiz.io/blog/php2shell-php-rce",
+      "https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-109619"
+    ]
   }
 ]
